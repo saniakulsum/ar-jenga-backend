@@ -1,5 +1,8 @@
-import * as THREE from './node_modules/three/src/Three.js';
+import * as THREE from 'three';
 import { ARButton } from 'three/examples/jsm/webxr/ARButton.js';
+
+
+
 import * as CANNON from 'cannon-es';
 import { XREstimatedLight } from 'three/examples/jsm/Addons.js';
 
@@ -115,7 +118,7 @@ let physicsEnabled = false; //for toggling physics
 const blockMaterial = new CANNON.Material({ friction: 10.0, restitution: 0.0 }); //adding high friction so model remains stable
 
 // Connect to the WebSocket server
-const socket = io("https://ar-jenga-final.onrender.com");   //change after deploying on render first 
+const socket = io("http://localhost:3000");   //change after deploying on render first 
 
 //called when player clicks on the ready button 
 function notifyReady() {

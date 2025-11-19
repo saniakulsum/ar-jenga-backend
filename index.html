@@ -204,7 +204,7 @@
 		window.baseHeight=10;
 		document.getElementById('start-game').disabled = true;
 
-		const socket = io("https://ar-jenga-final.onrender.com");   //first deploy the project on render and take the link and add here
+		const socket = io("http://localhost:3000");   //first deploy the project on render and take the link and add here
 
 		document.getElementById('create-room-button').addEventListener('click', () => {
 			if (!window.id) {
